@@ -1,6 +1,6 @@
 # AI Prompt Portfolio — Zsofia Raffa (zSofisticated)
 
-I'm a GTM and AI Growth Advisor with 15+ years of B2B marketing experience across EMEA. This repo is a small, working sample of how I design AI systems that do real operational work — not toy demos.
+I'm a GTM and AI Growth Advisor with 10+ years of B2B marketing experience across EMEA. This repo is a small, working sample of how I design AI systems that do real operational work — not toy demos.
 
 If you're evaluating whether I can help your team put AI to work in a way that actually changes how you operate day to day, start here.
 
