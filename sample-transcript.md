@@ -1,6 +1,6 @@
 # Sample Transcript: Discovery Call
 
-**Attendees:** Zsofia Raffa (Consultant), Béla Example (VP Marketing, Amazing SaaS), Petra Template (Head of Sales Ops, Amazing SaaS)
+**Attendees:** Zsofia Raffa (GTM & AI growth expert), Béla Example (VP Marketing, Amazing SaaS), Petra Template (Head of Sales Ops, Amazing SaaS)
 **Date:** March 2026
 **Context:** First discovery call after inbound inquiry about GTM/AI enablement support.
 

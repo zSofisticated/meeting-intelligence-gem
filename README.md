@@ -1,8 +1,8 @@
 # AI Prompt Portfolio — Zsofia Raffa (zSofisticated)
 
-I'm a GTM and AI Growth Advisor with 10+ years of B2B marketing experience across EMEA. This repo is a small, working sample of how I design AI systems that do real operational work — not toy demos.
+I'm Zsofia Raffa, a GTM and AI growth expert with 15+ years of B2B marketing experience across EMEA. This repo is a small, working sample of how I design AI systems that do real operational work — not toy demos.
 
-If you're evaluating whether I can help your team put AI to work in a way that actually changes how you operate day to day, start here.
+If you want to see what it looks like when AI actually changes how a team operates day to day, start here.
 
 ---
 
@@ -16,15 +16,15 @@ A production-ready system prompt (built for Google Gemini Gems, portable to Clau
 - A ready-to-send follow-up email draft
 - Internal next steps and a proposed agenda for the next meeting
 
-### [`example/sample-transcript.md`](./example/sample-transcript.md)
+### [`sample-transcript.md`](./sample-transcript.md)
 A realistic discovery-call transcript, so you can see the kind of raw input this is designed to handle.
 
-### [`example/sample-output.md`](./example/sample-output.md)
-The full output generated from that transcript — see exactly what a client or a consultant gets back, with no editing required.
+### [`sample-output.md`](./sample-output.md)
+The full output generated from that transcript — see exactly what a team gets back, with no editing required.
 
 ---
 
-## Why this matters if you're hiring or engaging me
+## Why this matters
 
 Most "AI prompt" portfolios show clever one-liners. This one shows a system: something that takes a messy, real-world input (a transcript nobody has time to clean up) and produces multiple deliverables a business actually uses the same day — a summary for the file, an email that goes out to the client, and a coaching layer that makes the *next* call better than the last one.
 
@@ -34,12 +34,12 @@ That's the standard I hold my GTM and AI-enablement work to: not "here's an inte
 
 ## About me
 
-I help companies and independent professionals turn AI from a novelty into a growth lever — go-to-market strategy, AI-enabled content and sales systems, and hands-on training for non-technical teams. Background spans Tesla Energy, Kodak Alaris, ADLINK Technology (NVIDIA partner ecosystem), Mindshare/WPP, and IBM.
+I'm a B2B marketing and AI growth expert focused on turning AI from a novelty into a growth lever — go-to-market strategy, partner marketing, AI-enabled content and sales systems, and hands-on training for non-technical teams. Background spans Tesla Energy, Kodak Alaris, ADLINK Technology (NVIDIA partner ecosystem), Mindshare/WPP, and IBM.
 
 - Website / blog: [zsofisticated.com](https://zsofisticated.com)
-- Available for: fractional GTM/AI advisory, full-time senior marketing roles, and adjunct teaching in AI/growth curricula
+- LinkedIn: [in/zsofia-raffa](https://www.linkedin.com/in/zsofia-raffa)
 
-If a system like this would be useful inside your business, [let's talk](https://zsofisticated.com).
+Building something similar or want to swap notes on AI in go-to-market? [Connect on LinkedIn](https://www.linkedin.com/in/zsofia-raffa).
 
 ---
 
