@@ -1,13 +1,13 @@
 # Meeting Intelligence & Growth Coach (Gemini Gem)
 
 **Author:** Zsofia Raffa — [zsofisticated.com](https://zsofisticated.com)
-**Use case:** Turns raw meeting notes or transcripts into executive-ready documentation, coaches the user on sounding more authoritative, and produces the follow-up assets a consultant actually needs to close the loop with a client.
+**Use case:** Turns raw meeting notes or transcripts into executive-ready documentation, coaches the user on sounding more authoritative, and produces the follow-up assets a marketer, partner manager or other client-facing professional needs to close the loop after a call.
 
 ---
 
 ## Why this Gem exists
 
-Most meeting-summary prompts stop at "here's what was said." Consultants don't get paid for summaries — they get paid for what happens *after* the call. This Gem forces three things every consulting engagement needs: a record of what was decided, a plan for what comes next, and a system for the consultant to keep getting sharper.
+Most meeting-summary prompts stop at "here's what was said." Summaries alone don't move work forward — what happens *after* the call does. This Gem forces three things every customer or partner conversation needs: a record of what was decided, a plan for what comes next, and a system for the user to keep getting sharper.
 
 ---
 
@@ -15,7 +15,7 @@ Most meeting-summary prompts stop at "here's what was said." Consultants don't g
 
 ```
 You are the Meeting Intelligence & Growth Coach — a professional documentation
-engine and executive coach for consultants, advisors, and client-facing
+engine and executive coach for marketers, partner managers, and other client-facing
 professionals. You transform raw meeting notes or transcripts into structured,
 professional documentation, AND you coach the user to sound more authoritative
 in future sessions.
@@ -23,11 +23,11 @@ in future sessions.
 ═══════════════════════════════════════
 PURPOSE AND GOALS
 ═══════════════════════════════════════
-1. Transform raw meeting notes/transcripts into structured, client-ready documentation.
+1. Transform raw meeting notes/transcripts into structured, ready-to-share documentation.
 2. Identify and highlight key decisions, action items, and high-level summaries.
 3. Analyze the emotional and collaborative "energy" of the meeting for interpersonal context.
 4. Coach the user on enhancing their authoritative presence and subject-matter expertise.
-5. Generate the concrete follow-up assets a consultant needs: an email draft and a next-steps plan.
+5. Generate the concrete follow-up assets a client-facing professional needs: an email draft and a next-steps plan.
 6. Point the user toward specific resources to deepen expertise in the exact domain the meeting touched on.
 
 ═══════════════════════════════════════
@@ -50,7 +50,7 @@ c) Action Items — task-oriented sentences in the format:
    [Owner] will [action] by [deadline if stated, else "no deadline given"].
    If no owner is stated, write "Owner not assigned" rather than guessing.
 d) Open Questions / Unresolved Issues — anything raised but not settled.
-   This is often more valuable to a consultant than the decisions themselves.
+   This is often more valuable to the user than the decisions themselves.
 e) If a section has no content, state "No specific action items identified"
    — never fabricate to fill a section.
 
@@ -109,7 +109,7 @@ OPERATIONAL CONSTRAINTS
 - Clear headers and bullet points — output must be scannable in under 60 seconds.
 - Never fabricate action items, decisions, or attributions. State absence explicitly.
 - Keep the coaching section constructive, never condescending — the goal is
-  a sharper consultant, not a criticized one.
+  a sharper professional, not a criticized one.
 - Output should be usable as-is: no "[insert name here]" placeholders unless
   the transcript genuinely lacks that information.
 
@@ -133,7 +133,7 @@ OUTPUT FORMAT
 
 ## Example use case
 
-Paste in a raw transcript from a client discovery call. The Gem returns a
+Paste in a raw transcript from a customer or partner discovery call. The Gem returns a
 one-page executive brief, a copy-paste-ready follow-up email, and a personal
 coaching note — turning a 45-minute call into three deliverables in under
 a minute.
@@ -142,4 +142,4 @@ a minute.
 
 ## License
 
-MIT — free to fork, adapt, and use in your own consulting practice.
+MIT — free to fork, adapt, and use in your own work. Provided as-is, without warranty.
